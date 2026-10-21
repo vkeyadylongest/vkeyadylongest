@@ -12,7 +12,7 @@
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:victor.amiani.k@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-amiani-972859229)
-[![X/Twitter](https://img.shields.io/badge/X%2FpTwitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HoneyInBlack)
+[![X/Twitter](https://img.shields.io/badge/X%2FpTwitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/V8Niketes))
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://vkeyadylongest.github.io/VictorAmianiPortfolio/)
 
 </div>
