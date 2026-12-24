@@ -160,8 +160,7 @@
 ## 🐍 04. Contribution Flow
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vkeyadylongest/vkeyadylongest/output/github-contribution-grid-snake-dark.svg" alt="Animated snake moving through the GitHub contribution grid" width="100%" />
-</p>
+<img src="https://raw.githubusercontent.com/vkeyadylongest/vkeyadylongest/output/snake.svg" alt="Contribution snake" width="100%" /></p>
 
 <br />
 
