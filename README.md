@@ -81,7 +81,7 @@ A five-question quiz with instant feedback.
 ### 🍲 Recipe Cookbook Dashboard
 
 <p align="center">
-  <a href="https://vkeyadylongest.github.io/Recipe-Cookbook-Dashboard/"><img src="./assets/screenshots/recipes.png" alt="Grid of Kenyan recipe cards with difficulty labels" width="600" /></a>
+  <a href="https://vkeyadylongest.github.io/Recipe-Cookbook-Dashboard/"><img src="./assets/recipes.png" alt="Grid of Kenyan recipe cards with difficulty labels" width="600" /></a>
 </p>
 
 Six Kenyan dishes, from ugali to pilau, laid out as recipe cards.
@@ -100,7 +100,7 @@ Six Kenyan dishes, from ugali to pilau, laid out as recipe cards.
 ### 🗂️ Flashcard Study Tool
 
 <p align="center">
-  <a href="https://vkeyadylongest.github.io/Flashcard-Study-Tool/"><img src="./assets/screenshots/flashcards.png" alt="Flashcard showing the term Photosynthesis" width="600" /></a>
+  <a href="https://vkeyadylongest.github.io/Flashcard-Study-Tool/"><img src="./assets/flashcards.png" alt="Flashcard showing the term Photosynthesis" width="600" /></a>
 </p>
 
 A flip-card study tool that works with mouse or keyboard.
