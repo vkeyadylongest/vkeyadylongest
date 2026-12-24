@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="V8NIKETES: Code, Build, Learn, Grow">
+  <style>
+    text{font-family:'JetBrains Mono',Consolas,Menlo,monospace}
+    .name{font-size:96px;font-weight:700;fill:#F0F6FC}
+    .tag{font-size:30px;fill:#58A6FF}
+    .cur{fill:#7C3AED;animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.cur{animation:none}}
+  </style>
+  <rect width="1200" height="300" rx="16" fill="#0D1117"/>
+  <path d="M80 70 L130 150 L80 230" fill="none" stroke="#7C3AED" stroke-width="18"/>
+  <text class="name" x="180" y="165" textLength="580" lengthAdjust="spacingAndGlyphs">V8NIKETES</text>
+  <rect class="cur" x="780" y="92" width="36" height="80"/>
+  <text class="tag" x="182" y="228">Code. Build. Learn. Grow.</text>
+</svg>
