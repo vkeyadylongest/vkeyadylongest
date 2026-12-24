@@ -43,7 +43,7 @@ Right now I'm working on writing clearer JavaScript and getting comfortable with
 ### 🧮 Calculator
 
 <p align="center">
-  <a href="https://vkeyadylongest.github.io/Calculator/"><img src="./assets/screenshots/calculator.png" alt="Calculator showing 12 × 8 = 96" width="600" /></a>
+  <a href="https://vkeyadylongest.github.io/Calculator/"><img src="./assets/calculator.png" alt="Calculator showing 12 × 8 = 96" width="600" /></a>
 </p>
 
 A two-number calculator that checks your input before it answers.
@@ -62,7 +62,7 @@ A two-number calculator that checks your input before it answers.
 ### 🧠 Multiple Choice Quiz
 
 <p align="center">
-  <a href="https://vkeyadylongest.github.io/Quiz-App/"><img src="./assets/screenshots/quiz.png" alt="Quiz with the correct answer highlighted in green" width="600" /></a>
+  <a href="https://vkeyadylongest.github.io/Quiz-App/"><img src="./assets/quiz.png" alt="Quiz with the correct answer highlighted in green" width="600" /></a>
 </p>
 
 A five-question quiz with instant feedback.
