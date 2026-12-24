@@ -151,8 +151,7 @@
 
 <div align="center">
   <a href="https://github.com/vkeyadylongest">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vkeyadylongest&bg_color=0D1117&color=58A6FF&line=BC8CFF&point=FFFFFF&area=true&hide_border=true" alt="V8NIKETES GitHub contribution activity graph" width="100%" />
-  </a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vkeyadylongest&theme=github-compact" alt="Contribution activity graph" width="100%" />  </a>
 </div>
 
 ---
