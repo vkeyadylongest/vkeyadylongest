@@ -19,7 +19,7 @@
 <table width="100%">
   <tr>
     <td width="160" align="center" valign="middle">
-      <img src="https://github.com/vkeyadylongest.png" width="130" style="border-radius: 50%;" alt="V8NIKETES GitHub profile picture" />
+      <img src="https://github.com/vkeyadylongest.png" width="130" alt="V8NIKETES GitHub profile picture" />
     </td>
     <td valign="middle">
       <h2>👋 Hi, I'm V8NIKETES</h2>
@@ -73,7 +73,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🧮 Calculator</h3>
-      <p align="center">A interactive calculator built to master JavaScript logic, state evaluation, and keypress events.</p>
+      <p align="center">An interactive calculator built to master JavaScript logic, state evaluation, and keypress events.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
@@ -151,7 +151,8 @@
 
 <div align="center">
   <a href="https://github.com/vkeyadylongest">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vkeyadylongest&theme=github-compact" alt="Contribution activity graph" width="100%" />  </a>
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vkeyadylongest&theme=github-compact" alt="Contribution activity graph" width="100%" />
+  </a>
 </div>
 
 ---
@@ -159,14 +160,14 @@
 ## 🐍 04. Contribution Flow
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/vkeyadylongest/vkeyadylongest/output/snake.svg" alt="Contribution snake" width="100%" /></p>
+  <img src="https://raw.githubusercontent.com/vkeyadylongest/vkeyadylongest/output/snake.svg" alt="Contribution snake" width="100%" />
+</p>
 
 <br />
 
 <div align="center">
   <h3>⚡ Currently Building. Constantly Learning.</h3>
   <p><em>Every project is a new level. Every bug is a lesson. Every commit moves me forward.</em></p>
-</div>
   <p><sub>Stay curious. Keep building. Let the code speak.</sub></p>
   <a href="https://github.com/vkeyadylongest"><img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-0B0F1A?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Explore V8NIKETES repositories" /></a>
 </div>
