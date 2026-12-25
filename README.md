@@ -19,11 +19,9 @@
 ## 👋 01. About Me
 
 <img src="https://github.com/vkeyadylongest.png" width="120" align="right" alt="V8NIKETES profile picture" />
+I'm V8NIKETES, an aspiring frontend developer learning through hands-on projects. I build small web applications using HTML, CSS, and JavaScript, learning from mistakes and solving problems as they come.
 
-I'm V8NIKETES, a beginner frontend developer. I learn by building small web apps with HTML, CSS and JavaScript, then figuring out whatever breaks along the way.
-
-Right now I'm working on writing clearer JavaScript and getting comfortable with Git and GitHub. My goal is to build useful apps, with React as my next step and Python after that.
-
+Currently, I'm focused on improving my JavaScript skills, writing cleaner code, and mastering Git and GitHub. My aim is to create practical, useful applications, move on to React, and eventually explore Python.
 ---
 
 ## 🛠️ 02. Toolkit & Focus
